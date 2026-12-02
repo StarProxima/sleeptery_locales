@@ -435,6 +435,13 @@ goals:
     cardDetail:
       secondaryButtonText: Выбрать другую цель
       secondaryButtonTextFake: Выбрать цель
+      toasts:
+        goalNotFound:
+          title: Не удалось выбрать цель!
+          text: Попробуйте еще раз!
+        userGoalAlreadyExists:
+          title: У вас уже есть цель!
+          text: Нельзя выбрать новую цель, если есть активная цель!
       body:
         initial:
           title: 21 день — и ты увидишь разницу
@@ -1139,6 +1146,10 @@ authReg:
     subtitle: будет отображаться в турнирной таблице
     buttonText: Продолжить
     hint: Введи его здесь
+    nick: Никнейм
+    toasts:
+      formSuccessful:
+        title: Данные анкеты успешно отправлены!
     errors:
       mismatch: Не те цифры, попробуй еще раз
       expired: Время действия кода истекло
@@ -1181,6 +1192,17 @@ permission:
   secondaryButtonText: Пропустить
   screen:
     notificationsSettings:
+      validators:
+        hours:
+          empty: Часы должны быть заполнены!
+          gt23: Ввведите часы от 0 до 23
+          lt0: Часы не могут быть отрицательными!
+          invalid: Некорректный ввод
+        minutes:
+          empty: Минуты должны быть заполнены!
+          gt59: Введите минуты от 0 до 59
+          lt0: Минуты не могут быть отрицательными!
+          invalid: Некорректный ввод
       appBarTitle: Уведомления
       buttons:
         remindLibrary: Напомнить
@@ -2025,6 +2047,10 @@ premium:
 promocodes:
   screen:
     promocodes:
+      toasts:
+        cantBuy:
+          title: Не удалось приобрести промокод!
+          text: Попробуйте ещё раз или обратитесь в тех. поддержку!
       title: 'Мои промокоды'
       noPromocodes: Нет действующих промокодов
       card:
@@ -2260,6 +2286,10 @@ diary:
       secondaryButtonText: Пропустить
     fillDiary:
       appBar: Ритуалы
+      toasts:
+        cantFill:
+          title: Не удалось заполнить дневник!
+          text: Попробуйте позже или обратитесь в тех. поддержку
       diaryBody:
         habits: Ритуалы и привычки
         sleepRate:
@@ -2420,6 +2450,8 @@ diary:
 deviceInstructions:
   appBar: Подключение трекера
   appleHealthAppBar: Подключение устройства
+  appleHealthLabel: Здоровье
+  deviceAppLabel: Приложение трекера
   addDevice:
     title: Какая у вас модель устройства?
     titleV2: Укажи конкретней
@@ -2810,6 +2842,14 @@ deviceInstructions:
 
 profileEdit:
   appBar: Редактировать профиль
+  validators:
+    fullName:
+      label: Имя
+    username:
+      label: Никнейм
+      errors:
+        e422: Ошибка валидации
+        e404: Ошибка на сервере
   labels:
     name: Ваше имя
     nickname: Никнейм
@@ -3607,6 +3647,16 @@ dialogs:
       buttonText: Поставить 5 звезд →
 
 bottomSheets:
+  ringDiagnostic:
+    title: Диагностика кольца
+    text: "После включения Sleeptery сохраняет стадии сна, пульс и его вариабельность, давление, сатурацию, температуру, физическую активность. В журнал могут попасть данные из памяти кольца, которые не вошли в отчёт. Эти данные попадут в архив, если выбрать выгрузку с данными кольца."
+    additionalData: Записывать подробности
+    cantStart: Не удалось применить настройку. Попробуйте ещё раз.
+    diagnostic:
+      cantLoad: Не удалось выгрузить диагностику. Попробуйте ещё раз.
+      loading: Собираем диагностику...
+      shareWithRing: Выгрузить с данными кольца
+      share: Выгрузить диагностику
   promocodeOffer:
     toasts:
       copyIsError:
@@ -3973,6 +4023,7 @@ bottomSheets:
       email: Электронная почта
       tgBot: Telegram
       maxBot: MAX
+      ringDiagnostic: Диагностика кольца
       faq: Может быть ответ уже есть
     buttonText: Закрыть
 
@@ -4210,6 +4261,9 @@ bottomSheets:
     secondaryButtonText: Не удалять аккаунт
 
   addHabit:
+    toasts:
+      alreadyExist:
+        title: Такой ритуал/привычка уже существует!
     title: Добавить свой вариант
     subtitle: Придумай простое название своему действию
     buttonText: Добавить
