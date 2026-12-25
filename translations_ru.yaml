@@ -334,6 +334,8 @@ trainings:
     free: Свободная тренировка
     crossfit: Кроссфит
     indoorFitness: Фитнес в зале
+    aerobics: Аэробика
+    jumpingRope: Скакалка
     other: Тренировка
   cards:
     history:
