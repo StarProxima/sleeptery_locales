@@ -4241,6 +4241,7 @@ bottomSheets:
     secondaryButtonText: Ничего из этого не делал
 
   completeFillDiary:
+    title: Еще один день заботы о себе
     subtitle: Заполняйте дневник каждый день и получайте подушки (максимум 25)
     buttonText: Забрать подушки
 
