@@ -206,6 +206,8 @@ shared:
   sign:
     centeredDot: "·"
     plus: +
+    email: "@"
+    question: "?"
   fakeAmountPillows: 100
   countWakeUpV2(map):
     0: 1
@@ -1137,6 +1139,9 @@ authReg:
     toast:
       title: Ошибка
       text: Пин-код уже был отправлен на данный email
+    suggestion:
+      title: "Может,"
+      dontChangeBtn: Оставить как есть
     toastEmailNotExist:
       title: Такого аккаунта еще нет, зарегистрируйтесь!
     newUser:
